@@ -6,6 +6,7 @@ import {siteIndexable} from '@/lib/indexing';
 import { SiteMotion } from '@/components/site-motion';
 import { Header, Tracking } from '@/components/site-client';
 import { Footer } from '@/components/site';
+import { Analytics } from '@vercel/analytics/next';
 export const metadata: Metadata = {
  metadataBase:new URL(origin),
  openGraph:{images:[sharePhoto]},
