@@ -21,7 +21,7 @@
       1024,
       1440
     ],
-    "contact_first_input_y_at_390": 541.6,
+    "contact_first_input_y_at_390": 521.8125,
     "horizontal_overflow": false,
     "service_city_preselection": "passed",
     "input_retained_after_validation_and_server_error": "passed",
@@ -39,5 +39,16 @@
   },
   "preview_email": "RESEND_API_KEY is absent from preview; no change to production credentials",
   "performance": "Existing live baseline from original audit only. Updated preview Lighthouse and field CWV results not measured.",
-  "production_publication": "pending user authorization"
+  "production_publication": "pending user authorization",
+  "deployment": {
+    "url": "https://apex-cleans-austin-i9mcuw47a-lawbick-8694s-projects.vercel.app",
+    "environment": "preview",
+    "status": "READY",
+    "build_seconds": 35,
+    "source_commit": "2252a96",
+    "contact_status": 200,
+    "robots": "noindex, nofollow; robots.txt Disallow /",
+    "browser_access": "Vercel login required; local browser preview verified",
+    "temporary_automation_access": "Verification CLI automatically created two access keys; both revoked and existing authentication preserved."
+  }
 }
