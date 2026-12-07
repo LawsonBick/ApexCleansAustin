@@ -13,7 +13,7 @@ export function SiteMotion() {
     const seen = new WeakSet<Element>();
     const elements = document.querySelectorAll<HTMLElement>(
       '.section-heading, .service, .review-quote, .work-grid figure, .process li, ' +
-      '.owner-copy, .quote-intro, .quote-card, .gallery-full figure, .page-hero',
+      '.owner-copy, .quote-intro, .gallery-full figure, .page-hero',
     );
 
     function stop() {

@@ -1,11 +1,11 @@
-// Manually checked against the user-supplied Google listing on September 15, 2026.
+// Rating and count checked against the user-supplied Google listing on December 6, 2026.
 // Keep this snapshot dated; no API or live review feed is connected.
 export const googleReviews = {
   rating: '5.0',
   writeReviewUrl: 'https://g.page/r/CYIpaN-6n35uEBM/review',
-  count: 5,
-  checkedAt: '2026-09-15',
-  checkedLabel: 'September 15, 2026',
+  count: 4,
+  checkedAt: '2026-12-06',
+  checkedLabel: 'December 6, 2026',
   url: 'https://www.google.com/maps/place/Apex+Window+Cleaning/data=!4m2!3m1!1s0x0:0x6e7e9fbadf682982',
 };
 

@@ -14,6 +14,16 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
   ]),
   {
+    files: ["app/**/*.tsx", "components/*.tsx"],
+    rules: {
+      // This small marketing site deliberately uses document navigation. Each
+      // visit gets fresh form state and mounts the page-scoped tracking/motion.
+      "@next/next/no-html-link-for-pages": "off",
+      // Photos use prebuilt responsive AVIF/WebP picture sources and dimensions.
+      "@next/next/no-img-element": "off",
+    },
+  },
+  {
     files: ["components/ui/**/*.{ts,tsx}", "hooks/use-mobile.ts"],
     rules: {
       // These files are vendored verbatim from shadcn@4.17.0. Keep the

@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-06",
+  "canonical_origin": "https://www.apexwindowcleaningatx.com",
+  "pages": [
+    {
+      "path": "/",
+      "primary_intent": "Apex brand and Austin / Lake Travis service overview",
+      "next_action": "Choose a service or request an on-site estimate",
+      "priority_market": false
+    },
+    {
+      "path": "/services",
+      "primary_intent": "Compare Apex service choices",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/about",
+      "primary_intent": "Brett and Apex business identity",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/gallery",
+      "primary_intent": "Inspect actual work and project photos",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/reviews",
+      "primary_intent": "Read sourced customer feedback",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/contact",
+      "primary_intent": "Request a free on-site estimate",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas",
+      "primary_intent": "Check service coverage",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/blog",
+      "primary_intent": "Find home-care planning answers",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/specials",
+      "primary_intent": "Plan a multi-service scope; no advertised discount",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/privacy",
+      "primary_intent": "Understand inquiry handling and analytics",
+      "next_action": "Support the decision and link to the appropriate next step",
+      "priority_market": false
+    },
+    {
+      "path": "/services/window-cleaning",
+      "primary_intent": "window cleaning in Austin and Lake Travis",
+      "next_action": "Request this service with the matching form selection",
+      "priority_market": false
+    },
+    {
+      "path": "/services/pressure-washing",
+      "primary_intent": "pressure washing in Austin and Lake Travis",
+      "next_action": "Request this service with the matching form selection",
+      "priority_market": false
+    },
+    {
+      "path": "/services/solar-panel-cleaning",
+      "primary_intent": "solar panel cleaning in Austin and Lake Travis",
+      "next_action": "Request this service with the matching form selection",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/spicewood",
+      "primary_intent": "Window cleaning and pressure washing coverage in spicewood",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": true
+    },
+    {
+      "path": "/service-areas/lakeway",
+      "primary_intent": "Window cleaning and pressure washing coverage in lakeway",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": true
+    },
+    {
+      "path": "/service-areas/bee-cave",
+      "primary_intent": "Window cleaning and pressure washing coverage in bee cave",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": true
+    },
+    {
+      "path": "/service-areas/austin",
+      "primary_intent": "Window cleaning and pressure washing coverage in austin",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": true
+    },
+    {
+      "path": "/service-areas/marble-falls",
+      "primary_intent": "Window cleaning and pressure washing coverage in marble falls",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/dripping-springs",
+      "primary_intent": "Window cleaning and pressure washing coverage in dripping springs",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/lago-vista",
+      "primary_intent": "Window cleaning and pressure washing coverage in lago vista",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/horseshoe-bay",
+      "primary_intent": "Window cleaning and pressure washing coverage in horseshoe bay",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/briarcliff",
+      "primary_intent": "Window cleaning and pressure washing coverage in briarcliff",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/point-venture",
+      "primary_intent": "Window cleaning and pressure washing coverage in point venture",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/jonestown",
+      "primary_intent": "Window cleaning and pressure washing coverage in jonestown",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/cedar-park",
+      "primary_intent": "Window cleaning and pressure washing coverage in cedar park",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/leander",
+      "primary_intent": "Window cleaning and pressure washing coverage in leander",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/west-lake-hills",
+      "primary_intent": "Window cleaning and pressure washing coverage in west lake hills",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/service-areas/kingsland",
+      "primary_intent": "Window cleaning and pressure washing coverage in kingsland",
+      "next_action": "Confirm coverage and request an estimate for this city",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/window-cleaning-cost",
+      "primary_intent": "Window cleaning cost in Austin: how to compare quotes",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/how-often-clean-windows",
+      "primary_intent": "How often should you clean windows in Austin and Lake Travis?",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/interior-vs-exterior-only",
+      "primary_intent": "Interior or exterior-only window cleaning: which do you need?",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/hard-water-stains-on-windows",
+      "primary_intent": "Hard-water spots on windows: what to ask before cleaning",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/screens-tracks-and-glass",
+      "primary_intent": "Screens, tracks and glass: what belongs in your window-cleaning quote?",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/architectural-window-cleaning",
+      "primary_intent": "Planning window cleaning for large panes and architectural glass",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/choose-window-cleaner",
+      "primary_intent": "How to compare window cleaners: scope, proof and communication",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/solar-panel-cleaning-guide",
+      "primary_intent": "What to share for a solar panel cleaning quote",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/solar-panel-cleaning-frequency",
+      "primary_intent": "When should solar panels be cleaned?",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    },
+    {
+      "path": "/blog/window-solar-care-after-storms",
+      "primary_intent": "Checking windows and solar panels after a storm",
+      "next_action": "Answer the planning question, then link to the relevant service",
+      "priority_market": false
+    }
+  ],
+  "retained_location_policy": "Retain the other existing areas until Search Console and verified coverage evidence justify consolidation."
+}

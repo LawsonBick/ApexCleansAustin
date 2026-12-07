@@ -5,7 +5,8 @@ import {origin,sharePhoto} from '@/lib/site';
 import {siteIndexable} from '@/lib/indexing';
 import { SiteMotion } from '@/components/site-motion';
 import { Header, Tracking } from '@/components/site-client';
-import { Footer } from '@/components/site';
+import {businessSchema} from '@/lib/business-schema';
+import { Footer, Schema } from '@/components/site';
 export const metadata: Metadata = {
  metadataBase:new URL(origin),
  openGraph:{images:[sharePhoto]},
@@ -16,4 +17,4 @@ export const metadata: Metadata = {
  verification:{google:'iSgpahMzRX78_l_YMNiUl4JGhXAL5f3wqrH5-Mf_qnA'},
  icons:{icon:'/images/apex-window-cleaning-logo.png'},
 };
-export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body><a className="skip" href="#main">Skip to content</a><Header/>{children}<Footer/><Tracking/><SiteMotion/><Analytics/></body></html>}
+export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body><a className="skip" href="#main">Skip to content</a><Schema data={businessSchema}/><Header/>{children}<Footer/><Tracking/><SiteMotion/><Analytics/></body></html>}

@@ -1,11 +1,11 @@
+import {WindowPricing} from '@/components/window-pricing';
 import {BeforeAfter} from '@/components/before-after';
 import {Reviews, GoogleRating} from '@/components/reviews';
 import {ArrowUpRight, Phone, MapPin, Check} from 'lucide-react';
-import {Photo,Services,Work,Process,FAQSection,QuoteSection,Schema} from '@/components/site';
-import {origin,businessHours,sharePhoto} from '@/lib/site';
-import {googleReviews} from '@/lib/reviews';
+import {Photo,Services,Work,Process,FAQSection,QuoteSection} from '@/components/site';
+import {origin,sharePhoto} from '@/lib/site';
 
-const description = 'Window cleaning and pressure washing in Austin and Lake Travis. Apex has 8 years in business. Free same-day quotes available. Call (512) 825-1484.';
+const description = 'Window cleaning and pressure washing in Austin and Lake Travis. Apex has 8 years in business. Free on-site estimates. Call (512) 825-1484.';
 export const metadata = {
  title:{absolute:'Window Cleaning & Pressure Washing Austin | Apex Window Cleaning'},
  description, alternates:{canonical:'/'},
@@ -20,12 +20,13 @@ export default function Home(){return <main id="main">
    <h1 className="hero-services-title">Window cleaning &amp; pressure washing <em>for Austin &amp; Lake Travis.</em></h1>
    <p className="hero-description">Clearer glass. Cleaner patios and driveways. Choose the care your home needs, with a free estimate from Apex.</p>
    <div className="hero-buttons"><a className="btn" data-quote="hero" href="/contact">Get a Free Quote <ArrowUpRight size={18}/></a><a className="hero-call" href="tel:+15128251484"><Phone size={17}/><span>Call (512) 825-1484</span></a></div>
-   <p className="hero-note">8 years in business. Free same-day quotes available.</p>
+   <p className="hero-note">8 years in business. Free on-site estimates.</p>
    <div className="hero-service-links" aria-label="Explore our main services"><a href="/services/window-cleaning">Window cleaning <ArrowUpRight size={15}/></a><a href="/services/pressure-washing">Pressure washing <ArrowUpRight size={15}/></a></div>
   </div>
   <div className="hero-photo"><Photo priority name="hero-gallery-1" alt="Expansive architectural glass reflecting the landscape around a modern home"/><div className="photo-label"><span className="label-line"/><span>Less between you<br/><strong>and the view.</strong></span></div></div>
  </section>
  <div className="proof-strip wrap"><span><MapPin size={18}/> Based in Spicewood</span><span><Check size={18}/> Free personal estimates</span><GoogleRating/><a href="/gallery">See Apex’s work <ArrowUpRight size={17}/></a></div>
+ <WindowPricing/>
  <section className="section wrap why-apex" aria-labelledby="why-apex-title">
   <div className="section-heading"><div><p className="eyebrow">Your home. Your priorities.</p><h2 id="why-apex-title">Local service.<br/>Clear expectations.</h2></div><p>Talk with Apex about what needs cleaning, how to access it, and what your estimate includes.</p></div>
   <div className="why-apex-grid">
@@ -38,5 +39,5 @@ export default function Home(){return <main id="main">
  <Reviews/><Services/><Work/>
  <section className="section wrap nearby-areas" aria-labelledby="nearby-title"><p className="eyebrow">Close to home</p><h2 id="nearby-title">Window &amp; exterior care<br/>around Lake Travis.</h2><p>Based in Spicewood, serving nearby communities and Austin. Share your city or ZIP code to confirm availability for your property.</p><div className="area-links">{[['Spicewood','spicewood'],['Lakeway','lakeway'],['Bee Cave','bee-cave'],['Austin','austin']].map(([name,slug])=><a key={slug} href={'/service-areas/'+slug}>{name}<ArrowUpRight size={18}/></a>)}</div><a className="text-link" href="/service-areas">See all service areas <ArrowUpRight size={18}/></a></section>
  <Process/><FAQSection/><QuoteSection/>
- <Schema data={{'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':origin+'/#business',name:'Apex Window Cleaning ATX',alternateName:'Apex Window Cleaning',url:origin,telephone:'+15128251484',email:'apexwood01@gmail.com',logo:origin+'/images/apex-window-cleaning-logo.png',sameAs:[googleReviews.url],openingHoursSpecification:businessHours.specification,areaServed:['Spicewood','Lake Travis','Austin','Lakeway','Bee Cave'],hasOfferCatalog:{'@type':'OfferCatalog',name:'Residential cleaning services',itemListElement:[['Window cleaning','window-cleaning'],['Pressure washing','pressure-washing'],['Solar panel cleaning','solar-panel-cleaning']].map(([name,slug])=>({'@type':'Offer',itemOffered:{'@type':'Service',name,url:origin+'/services/'+slug}}))}}}/>
+
  </main>}

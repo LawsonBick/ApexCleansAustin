@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "target": "local optimized production build; separate existing live form test",
+  "build": "passed",
+  "typecheck": "passed",
+  "lint": "passed",
+  "unit_tests": {
+    "passed": 10,
+    "failed": 0
+  },
+  "crawl": {
+    "pages": 38,
+    "assets": 105,
+    "errors": 0
+  },
+  "browser": {
+    "widths_checked": [
+      390,
+      430,
+      768,
+      1024,
+      1440
+    ],
+    "contact_first_input_y_at_390": 541.6,
+    "horizontal_overflow": false,
+    "service_city_preselection": "passed",
+    "input_retained_after_validation_and_server_error": "passed",
+    "empty_submission_focus": "name field",
+    "faq_keyboard": "Enter expands native summary",
+    "comparison_keyboard": "ArrowRight changes value 50 to 51",
+    "console_errors_final_homepage": 0
+  },
+  "live_quote_test": {
+    "site": "https://www.apexwindowcleaningatx.com/contact",
+    "label": "APEX-SEO-QA-2026-12-06",
+    "submitted_once": true,
+    "ui_result": "Your request has been accepted",
+    "mailbox_receipt": "not independently verified"
+  },
+  "preview_email": "RESEND_API_KEY is absent from preview; no change to production credentials",
+  "performance": "Existing live baseline from original audit only. Updated preview Lighthouse and field CWV results not measured.",
+  "production_publication": "pending user authorization"
+}

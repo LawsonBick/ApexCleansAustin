@@ -1,0 +1,674 @@
+{
+  "base": "http://localhost:5181",
+  "pageCount": 38,
+  "assetCount": 105,
+  "errors": [],
+  "pages": [
+    {
+      "path": "/",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "onsite_pricing": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing Austin | Apex Window Cleaning",
+      "description": "Window cleaning and pressure washing in Austin and Lake Travis. Apex has 8 years in business. Free on-site estimates. Call (512) 825-1484.",
+      "robots": "noindex, nofollow",
+      "details": 9
+    },
+    {
+      "path": "/services",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Services | Apex Window Cleaning",
+      "description": "Explore residential window cleaning, pressure washing, and solar panel cleaning from Apex.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/about",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "About Apex | Apex Window Cleaning",
+      "description": "Meet Brett and Apex Window Cleaning: 8 years in business, based in Spicewood and serving Lake Travis and Austin.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/gallery",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Our Work | Apex Window Cleaning",
+      "description": "Explore architectural glass, residential windows, and outdoor spaces from the Apex project gallery.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/reviews",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Customer Reviews | Apex Window Cleaning",
+      "description": "Read customer review excerpts for Apex Window Cleaning, with links to the original Google reviews.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/contact",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "onsite_pricing": true,
+        "no_old_promise": true
+      },
+      "title": "Get a Free Quote | Apex Window Cleaning",
+      "description": "Request a free on-site estimate for window cleaning or pressure washing. Contact Apex online or call (512) 825-1484.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Service Areas | Apex Window Cleaning",
+      "description": "Explore Apex Window Cleaning coverage from Spicewood around Lake Travis, Austin, and nearby communities.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Home Care Journal | Apex Window Cleaning",
+      "description": "Practical guides to window cleaning, solar panel care, and planning your next service.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/specials",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Specials | Apex Window Cleaning",
+      "description": "Plan the services you need and request a personal estimate. Apex does not advertise a fixed discount or package price.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/privacy",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Privacy | Apex Window Cleaning",
+      "description": "How Apex handles quote inquiries, contact details, website events, and email delivery.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/services/window-cleaning",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "service_schema": true,
+        "service_default": true,
+        "onsite_pricing": true,
+        "no_old_promise": true
+      },
+      "title": "Window cleaning in Austin & Lake Travis | Apex Window Cleaning",
+      "description": "Window cleaning in Austin and Lake Travis. One-story homes start at $200; two-story homes at $250. Included work and final pricing are confirmed on site.",
+      "robots": "noindex, nofollow",
+      "details": 9
+    },
+    {
+      "path": "/services/pressure-washing",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "service_schema": true,
+        "service_default": true,
+        "no_old_promise": true
+      },
+      "title": "Pressure washing in Austin & Lake Travis | Apex Window Cleaning",
+      "description": "Pressure washing for driveways, patios, and walkways in Austin, Lake Travis, and Spicewood. Request a quote for your outdoor surfaces.",
+      "robots": "noindex, nofollow",
+      "details": 5
+    },
+    {
+      "path": "/services/solar-panel-cleaning",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "service_schema": true,
+        "service_default": true,
+        "no_old_promise": true
+      },
+      "title": "Solar panel cleaning in Austin & Lake Travis | Apex Window Cleaning",
+      "description": "Clear away surface buildup with cleaning planned around your panels and access.",
+      "robots": "noindex, nofollow",
+      "details": 3
+    },
+    {
+      "path": "/service-areas/spicewood",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Spicewood | Apex Window Cleaning",
+      "description": "Spicewood is Apex\u2019s home base. Start with the glass you look through every day, whether that is a single picture window or a full wall of doors.",
+      "robots": "noindex, nofollow",
+      "details": 3
+    },
+    {
+      "path": "/service-areas/lakeway",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Lakeway | Apex Window Cleaning",
+      "description": "Apex serves Lakeway as part of its Lake Travis coverage. A quote starts with your home, your windows, and the parts of the view you want to refresh.",
+      "robots": "noindex, nofollow",
+      "details": 3
+    },
+    {
+      "path": "/service-areas/bee-cave",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Bee Cave | Apex Window Cleaning",
+      "description": "Request window cleaning in Bee Cave, with pressure washing and solar panel cleaning available to discuss alongside your glass.",
+      "robots": "noindex, nofollow",
+      "details": 3
+    },
+    {
+      "path": "/service-areas/austin",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Austin | Apex Window Cleaning",
+      "description": "Apex travels from Spicewood to serve Austin homes. Share your city or ZIP code so Apex can confirm coverage for your property.",
+      "robots": "noindex, nofollow",
+      "details": 3
+    },
+    {
+      "path": "/service-areas/marble-falls",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Marble Falls | Apex Window Cleaning",
+      "description": "Marble Falls is included in Apex\u2019s published service coverage. Contact Apex to discuss your property and arrange an estimate.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/dripping-springs",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Dripping Springs | Apex Window Cleaning",
+      "description": "Apex lists Dripping Springs in its residential service area. Describe your windows and location to begin planning.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/lago-vista",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Lago Vista | Apex Window Cleaning",
+      "description": "Lago Vista homeowners can inquire about window and exterior cleaning through Apex\u2019s Lake Travis service coverage.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/horseshoe-bay",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Horseshoe Bay | Apex Window Cleaning",
+      "description": "Horseshoe Bay is part of Apex\u2019s published coverage. Start with your service city and the work you have in mind.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/briarcliff",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Briarcliff | Apex Window Cleaning",
+      "description": "Apex serves Briarcliff within the Lake Travis area. Request the window care that fits your home.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/point-venture",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Point Venture | Apex Window Cleaning",
+      "description": "Point Venture is listed among Apex\u2019s Lake Travis service communities. Share your location to discuss scheduling.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/jonestown",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Jonestown | Apex Window Cleaning",
+      "description": "Contact Apex for residential window cleaning inquiries in Jonestown and the surrounding Lake Travis area.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/cedar-park",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Cedar Park | Apex Window Cleaning",
+      "description": "Cedar Park homeowners can contact Apex to discuss window cleaning and exterior care.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/leander",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Leander | Apex Window Cleaning",
+      "description": "Leander is included in Apex\u2019s published residential coverage. Send your city or ZIP to start an inquiry.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/west-lake-hills",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in West Lake Hills | Apex Window Cleaning",
+      "description": "Apex lists West Lake Hills within its service area. Tell us about your home\u2019s windows and access requirements.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/service-areas/kingsland",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Window Cleaning & Pressure Washing in Kingsland | Apex Window Cleaning",
+      "description": "Kingsland is part of Apex\u2019s published service coverage. Contact Apex to confirm arrangements for your property.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/window-cleaning-cost",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "onsite_pricing": true,
+        "no_old_promise": true
+      },
+      "title": "Window cleaning cost in Austin: how to compare quotes | Apex Window Cleaning",
+      "description": "Apex window cleaning starts at $200 for one-story homes and $250 for two-story homes. An on-site visit confirms the included work and final price.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/how-often-clean-windows",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "How often should you clean windows in Austin and Lake Travis? | Apex Window Cleaning",
+      "description": "Plan window cleaning around visible buildup, sprinkler exposure and indoor use. Choose when exterior-only or both sides need attention.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/interior-vs-exterior-only",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Interior or exterior-only window cleaning: which do you need? | Apex Window Cleaning",
+      "description": "Compare exterior-only and both-sides window cleaning, preparation and optional screen or track work before requesting your estimate.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/hard-water-stains-on-windows",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Hard-water spots on windows: what to ask before cleaning | Apex Window Cleaning",
+      "description": "Describe stubborn water spots, sprinkler exposure and cloudy glass before booking. Learn what to clarify about cleaning, treatment and expectations.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/screens-tracks-and-glass",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Screens, tracks and glass: what belongs in your window-cleaning quote? | Apex Window Cleaning",
+      "description": "Avoid scope surprises by asking about screens, window tracks, removal and detailing separately from the glass.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/architectural-window-cleaning",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Planning window cleaning for large panes and architectural glass | Apex Window Cleaning",
+      "description": "Prepare a useful quote request for tall windows, corner glazing, upper floors and glass with special access or care requirements.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/choose-window-cleaner",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "How to compare window cleaners: scope, proof and communication | Apex Window Cleaning",
+      "description": "Use practical questions to compare window-cleaning estimates, project examples, access arrangements and expectations.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/solar-panel-cleaning-guide",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "What to share for a solar panel cleaning quote | Apex Window Cleaning",
+      "description": "Prepare panel information, manufacturer care guidance and access details for a residential solar-cleaning inquiry.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/solar-panel-cleaning-frequency",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "When should solar panels be cleaned? | Apex Window Cleaning",
+      "description": "Use manufacturer guidance, visible conditions and safe access to discuss solar panel cleaning without assuming a fixed schedule or energy gain.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    },
+    {
+      "path": "/blog/window-solar-care-after-storms",
+      "checks": {
+        "status": true,
+        "h1": true,
+        "description": true,
+        "canonical": true,
+        "alt": true,
+        "faq_html": true,
+        "business_schema": true,
+        "article_schema": true,
+        "no_old_promise": true
+      },
+      "title": "Checking windows and solar panels after a storm | Apex Window Cleaning",
+      "description": "Observe safely from the ground, distinguish cleaning from repairs and prepare useful details for an exterior-cleaning inquiry.",
+      "robots": "noindex, nofollow",
+      "details": 0
+    }
+  ]
+}
